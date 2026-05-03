@@ -1,0 +1,8 @@
+/target/
+/*.db
+/*.db-shm
+/*.db-wal
+/bench.db
+/sqliteq.db
+/SQLITEQ_SPEC.md
+.DS_Store

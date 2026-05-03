@@ -1,0 +1,33 @@
+[package]
+name = "sqliteq"
+description = "Zero-polling job queues inside SQLite"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+version.workspace = true
+
+[dependencies]
+notify.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+tokio.workspace = true
+
+[[test]]
+name = "queue_test"
+path = "../../tests/queue_test.rs"
+
+[[test]]
+name = "watcher_test"
+path = "../../tests/watcher_test.rs"
+
+[[test]]
+name = "concurrent_test"
+path = "../../tests/concurrent_test.rs"
